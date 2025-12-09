@@ -1,0 +1,5 @@
+{
+  "name": "ExcelMatcher Pro",
+  "description": "A powerful tool to upload, clean, and match rows between two Excel/CSV datasets based on custom logic rules.",
+  "requestFramePermissions": []
+}
